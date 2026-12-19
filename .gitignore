@@ -1,0 +1,32 @@
+# Runtime configs & credentials (NEVER commit)
+设置.json
+*.env
+.env.*
+
+# Logs & local run records
+log/
+*.log
+*.jsonl
+*.csv
+*.xlsx
+已处理邮件.json
+最近一次检索统计.txt
+下载文件/
+邮件新下载/
+
+# Build & runtime artifacts
+*.exe
+*.spec
+build/
+dist/
+node_modules/
+__pycache__/
+*.py[cod]
+*.zip
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
