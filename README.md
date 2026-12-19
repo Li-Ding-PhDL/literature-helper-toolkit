@@ -9,10 +9,10 @@
 
 ## 快速使用（推荐：直接下载 exe）
 
-前往本仓库 **[Releases](../../releases)** 页面下载对应可执行文件，双击即可运行，无需安装 Python / Node.js：
+前往本仓库 **[Releases (v1.0.0)](https://github.com/Li-Ding-PhDL/literature-helper-toolkit/releases/tag/v1.0.0)** 页面下载对应可执行文件，双击即可运行，无需安装 Python / Node.js：
 
-- `文献求助助手_单文件修复版.exe` — 已内置 Node.js 运行时与 Playwright 组件，直接调用本机 Microsoft Edge 浏览器。
-- `文献邮件下载器.exe` — 独立桌面程序，使用前需在 QQ 邮箱网页版开启 IMAP/SMTP 服务并获取授权码。
+- [`literature-request-helper-v1.0.0.exe`](https://github.com/Li-Ding-PhDL/literature-helper-toolkit/releases/download/v1.0.0/literature-request-helper-v1.0.0.exe)（文献求助助手_单文件修复版）— 已内置 Node.js 运行时与 Playwright 组件，直接调用本机 Microsoft Edge 浏览器。
+- [`literature-mail-downloader-v1.0.0.exe`](https://github.com/Li-Ding-PhDL/literature-helper-toolkit/releases/download/v1.0.0/literature-mail-downloader-v1.0.0.exe)（文献邮件下载器）— 独立桌面程序，使用前需在 QQ 邮箱网页版开启 IMAP/SMTP 服务并获取授权码。
 
 ![文献求助助手主界面](docs/request-helper-ui.png)
 
